@@ -31,11 +31,26 @@ void setup(){
  
 void loop(){ 
 
+//read button state
+
   buttonState=digitalRead(buttonPin);
 
+//checks to see if button is HIGH, does not play melody and spin motor if true
   if(buttonState==HIGH){
 
-    analogWrite(motorPin, 175);
+  digitalWrite(motorPin, 0);// sets motor speed to 0
+
+  Serial.println("Button LOW"); //testing to see button state
+
+  noTone(buzzerPin); // no signal sent to buzzer
+
+  }
+
+  else{
+
+// buttonState is LOW plays melody and spins motor
+
+    digitalWrite(motorPin, 175); //sets motor speed to 175
 
     Serial.println("Button HIGH");
 
@@ -54,13 +69,6 @@ void loop(){
     delay(pauseBetweenNotes);
     
     }
-
-  }
-  else{
-
-  analogWrite(motorPin, 0);
-
-  Serial.println("Button LOW");
 
   }
   
