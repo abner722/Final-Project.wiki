@@ -1,1 +1,1 @@
-![]([URL=http://s53.photobucket.com/user/abnerzm/media/wiringdiagram_bb_zpseiwdi0rw.png.html][IMG]http://i53.photobucket.com/albums/g75/abnerzm/wiringdiagram_bb_zpseiwdi0rw.png[/IMG][/URL])
+![](http://i53.photobucket.com/albums/g75/abnerzm/wiringdiagram_bb_zpseiwdi0rw.png)
