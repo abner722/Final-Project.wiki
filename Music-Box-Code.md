@@ -36,6 +36,7 @@ void loop(){
   buttonState=digitalRead(buttonPin);
 
 //checks to see if button is HIGH, does not play melody and spin motor if true
+
   if(buttonState==HIGH){
 
   digitalWrite(motorPin, 0);// sets motor speed to 0
