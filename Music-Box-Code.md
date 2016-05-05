@@ -8,13 +8,28 @@ int buttonState=0;
 
 include "pitches.h"
 
-// notes in the melody:
+// notes in the melody the Bare Necessities from the JUNGLE BOOK:
 
-int melody[] = {NOTE_C4, NOTE_G3, NOTE_G3, NOTE_A3, NOTE_G3, 0, NOTE_B3, NOTE_C4};
+int melody[] = {NOTE_G6, NOTE_A6, NOTE_C6,
+  0,NOTE_E6, NOTE_DS6,
+  NOTE_E6, NOTE_D6, NOTE_C6, NOTE_C6, NOTE_C6,
+  NOTE_D6, NOTE_C6, NOTE_D6, NOTE_C6,
+  NOTE_D6, NOTE_C6, NOTE_A6, NOTE_A6, 0, NOTE_G6,
+  NOTE_C6, NOTE_G6, NOTE_C6, NOTE_C6, NOTE_E6,
+  NOTE_A7, NOTE_G6, NOTE_E6, NOTE_F6,
+  NOTE_D7,0};
 
 // note durations: 4 = quarter note, 8 = eighth note, etc.:
 
-int noteDurations[] = {4, 8, 8, 4, 4, 4, 4, 4};
+int noteDurations[] = {
+  4, 4, 4,
+  2, 4, 4,
+  4, 8, 8, 4, 8,
+  4, 4, 4, 4,
+  4, 8, 8, 4, 8, 8,
+  8, 4, 8, 4, 4,
+  4, 4, 4, 4,
+  2, 2};
 
 void setup(){ 
 
