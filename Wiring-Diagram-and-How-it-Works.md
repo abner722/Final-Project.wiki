@@ -13,6 +13,6 @@ The push button requires a pull down resistor(10k ohms), connected to ground, to
 
 The speaker requires a 330 ohm resistor to protect the speaker from to much power.
 
-The operate the motor properly you will need a 330 ohm resistor, NPN transitor, and a diode( an LED with work as well).    
+To operate the motor properly you will need a 330 ohm resistor, NPN transistor, and a diode( an LED with work as well). The transistor acts as a switch for turning the motor on and off based on a digital output pin. When the output pin reads high it allows power to flow to the motor until the button state changes to back to HIGH.
 
 
