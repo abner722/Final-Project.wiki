@@ -17,3 +17,5 @@ Total: ~ $13.61
 [other parts pricing](https://www.sparkfun.com/)
 
 [UNO pricing](http://www.microcenter.com/product/431997/Uno_R3_MainBoard)
+
+pricing current as of 5/5/16
