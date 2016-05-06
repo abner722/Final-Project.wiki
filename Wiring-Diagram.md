@@ -1,1 +1,0 @@
-![](http://i53.photobucket.com/albums/g75/abnerzm/wiringdiagram_bb_zpseiwdi0rw.png)
