@@ -74,7 +74,7 @@ source: Arduino example code, pitches.h is also included in the library
     } 
  
  
-   void loop(){ 
+    void loop(){ 
     if (Serial.available())
     {
     int speed = Serial.parseInt(); 
