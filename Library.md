@@ -1,27 +1,27 @@
 # Tone Source Code
-include "pitches.h"
+    #include "pitches.h"
 
-// notes in the melody:
+    // notes in the melody:
 
-int melody[] = {
+    int melody[] = {
 
-  NOTE_C4, NOTE_G3, NOTE_G3, NOTE_A3, NOTE_G3, 0, NOTE_B3, NOTE_C4
+    NOTE_C4, NOTE_G3, NOTE_G3, NOTE_A3, NOTE_G3, 0, NOTE_B3, NOTE_C4
 
-};
+    };
 
-// note durations: 4 = quarter note, 8 = eighth note, etc.:
+    // note durations: 4 = quarter note, 8 = eighth note, etc.:
 
-int noteDurations[] = {
+    int noteDurations[] = {
 
-  4, 8, 8, 4, 4, 4, 4, 4
+    4, 8, 8, 4, 4, 4, 4, 4
 
-};
+    };
 
-void setup() {
+    void setup() {
 
-  // iterate over the notes of the melody:
+    // iterate over the notes of the melody:
 
-  for (int thisNote = 0; thisNote < 8; thisNote++) {
+    for (int thisNote = 0; thisNote < 8; thisNote++) {
 
     // to calculate the note duration, take one second
 
@@ -45,56 +45,49 @@ void setup() {
 
     noTone(8);
 
-  }
+    }
 
-}
+    }
 
-void loop() {
+    void loop() {
 
-  // no need to repeat the melody.
+    // no need to repeat the melody.
 
-}
+    }
 
 source: Arduino example code, pitches.h is also included in the library
 
 #DC Motor Source code:
-int motorPin = 3;
+    int motorPin = 3;
  
-void setup() 
+    void setup() 
 
-{ 
-  pinMode(motorPin, OUTPUT);
+    { 
+    pinMode(motorPin, OUTPUT);
 
-  Serial.begin(9600);
+    Serial.begin(9600);
 
-  while (! Serial);
+    while (! Serial);
 
-  Serial.println("Speed 0 to 255");
+    Serial.println("Speed 0 to 255");
 
-} 
+    } 
  
  
-void loop() 
-
-{ 
-
-  if (Serial.available())
-
-  {
-
+   void loop()
+   { 
+   if (Serial.available())
+   {
     int speed = Serial.parseInt(); 
 
-    if (speed >= 0 && speed <= 255) // This if statement will prevent the user from entering invalid motor speeds
-   
- {
-
+    if (speed >= 0 && speed <= 255) // This if statement will prevent the user from entering invalid motor speeds   
+   {
       analogWrite(motorPin, speed); 
+    }
 
     }
 
-  }
-
-}
+    }
  
 source:https://github.com/Make-Magazine/UMP-Sample-Code/blob/master/_5V_Motor_Control/_5V_Motor_Control.ino
 accessed 4/20/16
