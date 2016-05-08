@@ -80,7 +80,8 @@ source: Arduino example code, pitches.h is also included in the library
    {
     int speed = Serial.parseInt(); 
 
-    if (speed >= 0 && speed <= 255) // This if statement will prevent the user from entering invalid motor speeds   
+    if (speed >= 0 && speed <= 255) // This if statement will prevent the user from entering invalid motor speeds 
+  
    {
       analogWrite(motorPin, speed); 
     }
