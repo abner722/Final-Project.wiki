@@ -1,70 +1,70 @@
-int motorPin = 3;
+    int motorPin = 3;
 
-int buzzerPin = 9;
+    int buzzerPin = 9;
 
-int buttonPin=2;
+    int buttonPin=2;
 
-int buttonState=0;
+    int buttonState=0;
 
-include "pitches.h"
+    #include "pitches.h"
 
-// notes in the melody the Bare Necessities from the JUNGLE BOOK:
+    // notes in the melody the Bare Necessities from the JUNGLE BOOK:
 
-int melody[] = {NOTE_G6, NOTE_A6, NOTE_C6,
-  0,NOTE_E6, NOTE_DS6,
-  NOTE_E6, NOTE_D6, NOTE_C6, NOTE_C6, NOTE_C6,
-  NOTE_D6, NOTE_C6, NOTE_D6, NOTE_C6,
-  NOTE_D6, NOTE_C6, NOTE_A6, NOTE_A6, 0, NOTE_G6,
-  NOTE_C6, NOTE_G6, NOTE_C6, NOTE_C6, NOTE_E6,
-  NOTE_A7, NOTE_G6, NOTE_E6, NOTE_F6,
-  NOTE_D7,0};
+    int melody[] = {NOTE_G6, NOTE_A6, NOTE_C6,
+    0,NOTE_E6, NOTE_DS6,
+    NOTE_E6, NOTE_D6, NOTE_C6, NOTE_C6, NOTE_C6,
+    NOTE_D6, NOTE_C6, NOTE_D6, NOTE_C6,
+    NOTE_D6, NOTE_C6, NOTE_A6, NOTE_A6, 0, NOTE_G6,
+    NOTE_C6, NOTE_G6, NOTE_C6, NOTE_C6, NOTE_E6,
+    NOTE_A7, NOTE_G6, NOTE_E6, NOTE_F6,
+    NOTE_D7,0};
 
-// note durations: 4 = quarter note, 8 = eighth note, etc.:
+    // note durations: 4 = quarter note, 8 = eighth note, etc.:
 
-int noteDurations[] = {
-  4, 4, 4,
-  2, 4, 4,
-  4, 8, 8, 4, 8,
-  4, 4, 4, 4,
-  4, 8, 8, 4, 8, 8,
-  8, 4, 8, 4, 4,
-  4, 4, 4, 4,
-  2, 2};
+    int noteDurations[] = {
+    4, 4, 4,
+    2, 4, 4,
+    4, 8, 8, 4, 8,
+    4, 4, 4, 4,
+    4, 8, 8, 4, 8, 8,
+    8, 4, 8, 4, 4,
+    4, 4, 4, 4,
+    2, 2};
 
-void setup(){ 
+    void setup(){ 
 
-  pinMode(motorPin, OUTPUT);
+    pinMode(motorPin, OUTPUT);
 
-  pinMode(buzzerPin, OUTPUT);
+    pinMode(buzzerPin, OUTPUT);
 
-  pinMode(buttonPin, INPUT);
+    pinMode(buttonPin, INPUT);
 
-  Serial.begin(9600);
+    Serial.begin(9600);
   
-} 
+    } 
  
  
-void loop(){ 
+    void loop(){ 
 
-//read button state
+    //read button state
 
-  buttonState=digitalRead(buttonPin);
+    buttonState=digitalRead(buttonPin);
 
-//checks to see if button is HIGH, does not play melody and spin motor if true
+    //checks to see if button is HIGH, does not play melody and spin motor if true
 
-  if(buttonState==HIGH){
+    if(buttonState==HIGH){
+ 
+    digitalWrite(motorPin, 0);// sets motor speed to 0
 
-  digitalWrite(motorPin, 0);// sets motor speed to 0
+    Serial.println("Button LOW"); //testing to see button state
 
-  Serial.println("Button LOW"); //testing to see button state
+    noTone(buzzerPin); // no signal sent to buzzer
 
-  noTone(buzzerPin); // no signal sent to buzzer
+    }
 
-  }
+    else{
 
-  else{
-
-// buttonState is LOW plays melody and spins motor
+    // buttonState is LOW plays melody and spins motor
 
     digitalWrite(motorPin, 175); //sets motor speed to 175
 
@@ -86,6 +86,6 @@ void loop(){
     
     }
 
-  }
+    }
   
-}
+    }
